@@ -41,7 +41,7 @@ Zur vollen Stunde ermittelt die Automation aus den nächsten sechs Stunden die g
 
 ### Batterieenergie für Preisspitzen sparen
 
-Bei einem SoC oberhalb des einstellbaren Grenzwerts darf die Hausbatterie jederzeit entladen. Am Grenzwert und darunter wird die Entladung auf die konfigurierbare Anzahl der teuersten Stunden im konfigurierbaren Preisprognosefenster beschränkt. Standardwerte sind 65 %, vier Stunden und zwölf Stunden. Die Regel hält den Batteriemodus außerhalb dieser Preisfenster auf `hold` und gibt ihn in den ausgewählten Stunden wieder frei. Während aktiver Netzladung greift die Entladesperre nicht. Bei ungültiger oder unvollständiger Preisprognose bleibt die Entladung unterhalb der SoC-Grenze gesperrt; bei deaktivierter Preisoptimierung wird eine eigene Sperre aufgehoben.
+Bei einem SoC oberhalb des einstellbaren Grenzwerts darf die Hausbatterie entladen, außer das aktuelle Preisintervall gehört zu den zwei günstigsten Stunden der nächsten sechs Stunden. In diesen günstigen Zeitfenstern wird die Entladung für den gesamten Haushalt gesperrt. Am Grenzwert und darunter wird sie auf die konfigurierbare Anzahl der teuersten Stunden im konfigurierbaren Preisprognosefenster beschränkt. Standardwerte sind 65 %, vier Stunden und zwölf Stunden. Während aktiver Netzladung greift die Entladesperre nicht. Bei ungültiger oder unvollständiger Preisprognose bleibt die Entladung unterhalb der SoC-Grenze gesperrt; bei deaktivierter Preisoptimierung wird eine eigene Sperre aufgehoben.
 
 Diese Steuervariablen gehören ins Dashboard **SynHomeAutomation**, nicht in **Energiestatistiken**:
 
