@@ -537,5 +537,3 @@ Die Diagramme sind als SVG-Dateien optimiert für GitHub-Rendering. Falls die Di
   ```
 
 Die SVG-Dateien sind vollständig GitHub-kompatibel und enthalten keine externen Scripts oder Links.
-
-Testzeile Sync: xxx.xxx.xxx.xxx und xxx.ddns.xxx
