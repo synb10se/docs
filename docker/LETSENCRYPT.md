@@ -76,6 +76,8 @@ docker exec certbot certbot renew --dry-run
 
 ## Nginx Konfiguration
 
+> Das vollständige Routing des Proxys steht in [NGINX-PROXY.md](NGINX-PROXY.md).
+
 Die `nginx.conf` ist bereits für Let's Encrypt konfiguriert:
 
 ```nginx

@@ -71,6 +71,8 @@ docker compose up -d
 
 ## 📖 Dokumentation
 
+- [NGINX-PROXY.md](NGINX-PROXY.md) – Reverse Proxy (libretranslate-proxy), Routing und HTTPS
+
 ### 🎯 Für neue User
 → **[SETUP.md](SETUP.md)** - Schritt-für-Schritt Anleitung
 

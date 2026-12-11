@@ -63,6 +63,8 @@ Open-Source Übersetzungs-Engine mit API.
 ### 3. **Nginx Reverse Proxy** (libretranslate-proxy)
 HTTPS-Proxy für sichere externe Kommunikation mit LibreTranslate.
 
+> Ausführliche Beschreibung, Routing und Fehlerbehebung: [NGINX-PROXY.md](NGINX-PROXY.md)
+
 | Eigenschaft | Wert |
 |:---|:---|
 | **Image** | `nginx:alpine` |

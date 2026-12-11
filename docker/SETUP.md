@@ -65,6 +65,8 @@ http://xxx.xxx.xxx.xxx   (dein Rechner)
 
 ## 🔐 Schritt 4: Let's Encrypt Zertifikat generieren
 
+> Zum Proxy, der das Zertifikat nutzt, siehe [NGINX-PROXY.md](NGINX-PROXY.md).
+
 1. **Web-UI öffnen**: http://xxx.xxx.xxx.xxx:8000
 
 2. **Status überprüfen**:

@@ -51,6 +51,8 @@ chmod 644 /etc/letsencrypt/archive/*/privkey*.pem
 
 ## Automatische Erneuerung
 
+> Zur Konfiguration des Proxys, der die Erneuerung über Port 80 bedient: [NGINX-PROXY.md](NGINX-PROXY.md).
+
 Certbot läuft täglich und erneuert Zertifikate automatisch. Nach Erneuerung:
 ```bash
 # Nginx neu laden (kein vollständiger Restart)
